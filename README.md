@@ -59,6 +59,25 @@ _On Windows_
 python main.py
 ```
 
+## Execution Output Example
+
+### Example on 300 image samples, 5 target images, and display the 5 most similar images
+
+<img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/e5dae063-9807-4854-9e71-ae347121a15a" />
+<img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/055d6988-7486-4fb1-8ada-ee21da01779f" />
+<img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/c48999d1-81bb-4222-a831-fbd1bc75d480" />
+<img width="1126" height="343" alt="image" src="https://github.com/user-attachments/assets/8ede942a-40bd-4f87-bd0d-6ae5fdc202ea" />
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/97541477-7ee0-4c07-b5c4-403b6fbc801e" />
+
+### Example on 150 image samples, 5 target images, and display the 5 most similar images
+
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/184de7d8-a25e-45e5-9efe-5ce1de78aa7b" />
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/e1a46987-6e37-44c4-b9ac-b36c84d8c2a2" />
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/a7de4c3c-065f-4490-80d9-bb50c6f57098" />
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/e4c5c8b4-c700-4291-92fe-9fe2545aa071" />
+<img width="1127" height="343" alt="image" src="https://github.com/user-attachments/assets/f15da5eb-239e-4f4b-88e7-df2e9859209a" />
+
+
 ## Contributors
 <table>
   <tr>
